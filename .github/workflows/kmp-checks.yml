@@ -75,7 +75,7 @@ jobs:
 
   ios-tests:
     name: iOS simulator tests
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     defaults:
       run:
         working-directory: kmp/measure-kmp
